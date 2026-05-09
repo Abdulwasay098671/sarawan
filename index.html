@@ -1,132 +1,399 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sarawan Restaurant Premium</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarawan Restaurant Premium</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
 
-body{background:#fffaf3;color:#333;}
+      body {
+        background: #fffaf3;
+        color: #333;
+      }
 
-nav{position:fixed;width:100%;top:0;background:#ffffffcc;backdrop-filter: blur(10px);padding:15px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.1);z-index:1000;}
-nav a{margin:0 15px;color:#333;text-decoration:none;font-weight:600;}
+      nav {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        background: #ffffffcc;
+        backdrop-filter: blur(10px);
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+      nav a {
+        margin: 0 15px;
+        color: #333;
+        text-decoration: none;
+        font-weight: 600;
+      }
 
-.hero{height:100vh;background:linear-gradient(rgba(255,250,240,0.7),rgba(255,250,240,0.9)), url('https://images.unsplash.com/photo-1555992336-03a23c6b0b9f');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:60px;}
+      .hero {
+        height: 100vh;
+        background:
+          linear-gradient(rgba(255, 250, 240, 0.7), rgba(255, 250, 240, 0.9)),
+          url("https://images.unsplash.com/photo-1555992336-03a23c6b0b9f");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding-top: 60px;
+      }
 
-.hero h1{font-family:'Playfair Display',serif;font-size:60px;color:#b67b00;}
-.hero p{margin:15px 0;font-size:20px;color:#555;}
-.hero button{padding:12px 30px;background:#c8a2ff;border:none;color:white;font-weight:bold;cursor:pointer;border-radius:30px;}
-.hero{
-    width: 100%;
-    height: 100vh;
-}
-.hero img{
-    width: 100%;
-    height: 100vh;
-}
-section{padding:80px 40px;}
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 60px;
+        color: #b67b00;
+      }
+      .hero p {
+        margin: 15px 0;
+        font-size: 20px;
+        color: #555;
+      }
+      .hero button {
+        padding: 12px 30px;
+        background: #c8a2ff;
+        border: none;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 30px;
+      }
+      .hero {
+        width: 100%;
+        height: 100vh;
+      }
+      .hero img {
+        width: 100%;
+        height: 100vh;
+      }
+      section {
+        padding: 80px 40px;
+      }
 
-h2{text-align:center;font-size:35px;margin-bottom:40px;color:#b67b00;font-family:'Playfair Display',serif;}
+      h2 {
+        text-align: center;
+        font-size: 35px;
+        margin-bottom: 40px;
+        color: #b67b00;
+        font-family: "Playfair Display", serif;
+      }
 
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+      .menu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
 
-.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,0.08);transition:0.3s;}
-.card:hover{transform:translateY(-8px);} 
-.card img{width:100%;height:180px;object-fit:cover;}
-.card .content{padding:20px;}
-.card h3{color:#c8a2ff;margin-bottom:10px;}
-.card p{color:#666;}
+      .card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-8px);
+      }
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+      .card .content {
+        padding: 20px;
+      }
+      .card h3 {
+        color: #c8a2ff;
+        margin-bottom: 10px;
+      }
+      .card p {
+        color: #666;
+      }
 
-.about{max-width:800px;margin:auto;text-align:center;line-height:1.8;color:#555;}
+      .about {
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+        line-height: 1.8;
+        color: #555;
+      }
 
-.event{max-width:600px;margin:auto;}
-.event input,.event textarea{width:100%;margin:10px 0;padding:12px;border:1px solid #ddd;border-radius:8px;}
-.event button{width:100%;padding:12px;background:#ffcc66;border:none;font-weight:bold;cursor:pointer;border-radius:8px;}
+      .event {
+        max-width: 600px;
+        margin: auto;
+      }
+      .event input,
+      .event textarea {
+        width: 100%;
+        margin: 10px 0;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+      .event button {
+        width: 100%;
+        padding: 12px;
+        background: #ffcc66;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 8px;
+      }
 
-footer{text-align:center;padding:20px;background:#fff;color:#777;border-top:1px solid #eee;}
-</style>
-</head>
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #fff;
+        color: #777;
+        border-top: 1px solid #eee;
+      }
+    </style>
+  </head>
 
-<body>
+  <body>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#bbq">BBQ</a>
+      <a href="#event">Events</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-<nav>
-<a href="#about">About</a>
-<a href="#menu">Menu</a>
-<a href="#bbq">BBQ</a>
-<a href="#event">Events</a>
-<a href="#contact">Contact</a>
-</nav>
+    <div class="hero">
+      <img src="./website_banner.png" alt="" />
+    </div>
 
-<div class="hero">
-<img src="./website_banner.png" alt="">
-</div>
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about">
+        Sarawan Restaurant brings you a premium dining experience inspired by
+        top BBQ restaurants like Kababjees. Enjoy authentic BBQ, fast food, and
+        unforgettable taste in a luxurious environment.
+      </div>
+    </section>
 
-<section id="about">
-<h2>About Us</h2>
-<div class="about">
-Sarawan Restaurant brings you a premium dining experience inspired by top BBQ restaurants like Kababjees. Enjoy authentic BBQ, fast food, and unforgettable taste in a luxurious environment.
-</div>
-</section>
+    <section id="menu">
+      <h2>Fast Food</h2>
+      <div class="menu">
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5C2FduZ8rfa39IllQwmDdivkMRubf9bn9Q&s"
+          />
+          <div class="content">
+            <h3>Zinger Burger</h3>
+            <p>Rs. 450</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7tWKyw6zBuQzMffAxLeNgZco249Qn1VkN9w&s"
+          />
+          <div class="content">
+            <h3>Beef Burger</h3>
+            <p>Rs. 500</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://www.recipetineats.com/tachyon/2019/08/Avocado-Chicken-Burgers_9.jpg"
+          />
+          <div class="content">
+            <h3>Chicken Burger</h3>
+            <p>Rs. 400</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvN0MnfxG5yFMrNJSTsTd4vuF34p6PKAOEg&s"
+          />
+          <div class="content">
+            <h3>Pizza Small</h3>
+            <p>Rs. 800</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeb0omgCZtSjJGhTCLaR6sCL9jjh9DmLCMg&s"
+          />
+          <div class="content">
+            <h3>Pizza Large</h3>
+            <p>Rs. 1200</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWzbqFTPUykuxzC8gwJPWIdhJvapm8mTSyVQ&s"
+          />
+          <div class="content">
+            <h3>Loaded Fries</h3>
+            <p>Rs. 400</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkeU6okXdNUSvlk9VuKn8HsWKd3YfRu9YXvA&s"
+          />
+          <div class="content">
+            <h3>French Fries</h3>
+            <p>Rs. 250</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://kudocook.com/wp-content/uploads/2024/09/64f6f3efa73e6.jpg"
+          />
+          <div class="content">
+            <h3>Shawarma</h3>
+            <p>Rs. 300</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHRdHm2oR3vEKWUMPfF9ptFqX2FgCnM5EfLQ&s"
+          />
+          <div class="content">
+            <h3>Chicken Roll</h3>
+            <p>Rs. 200</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeu5LjeLtYtj0rlODxdUE64qSOTjvqUpJ-cg&s"
+          />
+          <div class="content">
+            <h3>Club Sandwich</h3>
+            <p>Rs. 450</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="menu">
-<h2>Fast Food</h2>
-<div class="menu">
+    <section id="bbq">
+      <h2>BBQ & Grill</h2>
+      <div class="menu">
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQ0WecnLg8sANZQwm2l-GqC5Do6nnEaTuKQ&s"
+          />
+          <div class="content">
+            <h3>Chicken Tikka</h3>
+            <p>Rs. 650</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjN9QdKvIS51bnyq5PsPKrKLAGA2_HkPvnSg&s"
+          />
+          <div class="content">
+            <h3>Malai Boti</h3>
+            <p>Rs. 800</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXxItl923NdoiF4-ZvscLPofMnAjfVeOAx_g&s"
+          />
+          <div class="content">
+            <h3>Beef Bihari</h3>
+            <p>Rs. 900</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.ytimg.com/vi/bXt2iwWDgqo/maxresdefault.jpg" />
+          <div class="content">
+            <h3>BBQ Platter</h3>
+            <p>Rs. 1800</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ94dKPbMxsYt7WNq944qGv2BvG7issKPmlw&s"
+          />
+          <div class="content">
+            <h3>Seekh Kabab</h3>
+            <p>Rs. 600</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaNBQMxSJtrC2Ik3RFw1PUazPI6o7jYcWjAw&s"
+          />
+          <div class="content">
+            <h3>Chicken Reshmi Kabab</h3>
+            <p>Rs. 750</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://i.ytimg.com/vi/NasiPF08rZo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDqEJuymQz1kOig-WxqQmqzyk6qlQ"
+          />
+          <div class="content">
+            <h3>Mutton Chops</h3>
+            <p>Rs. 1500</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://www.saveur.com/uploads/2019/09/16-220816-PAMU-PESCADO_EMBARAZADO-018_3.jpg?auto=webp"
+          />
+          <div class="content">
+            <h3>Grilled Fish</h3>
+            <p>Rs. 1000</p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2arFzNsNTyHXbexUxNBVoGJ4pohZzdDdrrw&s"
+          />
+          <div class="content">
+            <h3>Chicken Wings BBQ</h3>
+            <p>Rs. 550</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.ytimg.com/vi/Xom_0HCZiGc/maxresdefault.jpg" />
+          <div class="content">
+            <h3>BBQ Handi</h3>
+            <p>Rs. 1300</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5C2FduZ8rfa39IllQwmDdivkMRubf9bn9Q&s"><div class="content"><h3>Zinger Burger</h3><p>Rs. 450</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7tWKyw6zBuQzMffAxLeNgZco249Qn1VkN9w&s"><div class="content"><h3>Beef Burger</h3><p>Rs. 500</p></div></div>
-<div class="card"><img src="https://www.recipetineats.com/tachyon/2019/08/Avocado-Chicken-Burgers_9.jpg"><div class="content"><h3>Chicken Burger</h3><p>Rs. 400</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvN0MnfxG5yFMrNJSTsTd4vuF34p6PKAOEg&s"><div class="content"><h3>Pizza Small</h3><p>Rs. 800</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeb0omgCZtSjJGhTCLaR6sCL9jjh9DmLCMg&s"><div class="content"><h3>Pizza Large</h3><p>Rs. 1200</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWzbqFTPUykuxzC8gwJPWIdhJvapm8mTSyVQ&s"><div class="content"><h3>Loaded Fries</h3><p>Rs. 400</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkeU6okXdNUSvlk9VuKn8HsWKd3YfRu9YXvA&s"><div class="content"><h3>French Fries</h3><p>Rs. 250</p></div></div>
-<div class="card"><img src="https://kudocook.com/wp-content/uploads/2024/09/64f6f3efa73e6.jpg"><div class="content"><h3>Shawarma</h3><p>Rs. 300</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHRdHm2oR3vEKWUMPfF9ptFqX2FgCnM5EfLQ&s"><div class="content"><h3>Chicken Roll</h3><p>Rs. 200</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeu5LjeLtYtj0rlODxdUE64qSOTjvqUpJ-cg&s"><div class="content"><h3>Club Sandwich</h3><p>Rs. 450</p></div></div>
+    <section id="event">
+      <h2>Event Booking</h2>
+      <div class="event">
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="Email" />
+        <input type="date" />
+        <textarea placeholder="Event Details"></textarea>
+        <button>Book Event</button>
+      </div>
+    </section>
 
-</div>
-</section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p style="text-align: center">Karachi | 0300-1234567</p>
+    </section>
 
-<section id="bbq">
-<h2>BBQ & Grill</h2>
-<div class="menu">
-
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQ0WecnLg8sANZQwm2l-GqC5Do6nnEaTuKQ&s"><div class="content"><h3>Chicken Tikka</h3><p>Rs. 650</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjN9QdKvIS51bnyq5PsPKrKLAGA2_HkPvnSg&s"><div class="content"><h3>Malai Boti</h3><p>Rs. 800</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXxItl923NdoiF4-ZvscLPofMnAjfVeOAx_g&s"><div class="content"><h3>Beef Bihari</h3><p>Rs. 900</p></div></div>
-<div class="card"><img src="https://i.ytimg.com/vi/bXt2iwWDgqo/maxresdefault.jpg"><div class="content"><h3>BBQ Platter</h3><p>Rs. 1800</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ94dKPbMxsYt7WNq944qGv2BvG7issKPmlw&s"><div class="content"><h3>Seekh Kabab</h3><p>Rs. 600</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaNBQMxSJtrC2Ik3RFw1PUazPI6o7jYcWjAw&s"><div class="content"><h3>Chicken Reshmi Kabab</h3><p>Rs. 750</p></div></div>
-<div class="card"><img src="https://i.ytimg.com/vi/NasiPF08rZo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDqEJuymQz1kOig-WxqQmqzyk6qlQ"><div class="content"><h3>Mutton Chops</h3><p>Rs. 1500</p></div></div>
-<div class="card"><img src="https://www.saveur.com/uploads/2019/09/16-220816-PAMU-PESCADO_EMBARAZADO-018_3.jpg?auto=webp"><div class="content"><h3>Grilled Fish</h3><p>Rs. 1000</p></div></div>
-<div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2arFzNsNTyHXbexUxNBVoGJ4pohZzdDdrrw&s"><div class="content"><h3>Chicken Wings BBQ</h3><p>Rs. 550</p></div></div>
-<div class="card"><img src="https://i.ytimg.com/vi/Xom_0HCZiGc/maxresdefault.jpg"><div class="content"><h3>BBQ Handi</h3><p>Rs. 1300</p></div></div>
-
-</div>
-</section>
-
-<section id="event">
-<h2>Event Booking</h2>
-<div class="event">
-<input type="text" placeholder="Name">
-<input type="email" placeholder="Email">
-<input type="date">
-<textarea placeholder="Event Details"></textarea>
-<button>Book Event</button>
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact</h2>
-<p style="text-align:center;">Karachi | 0300-1234567</p>
-</section>
-
-<footer>
-© 2026 Sarawan Restaurant | Premium Experience
-</footer>
-
-</body>
-</html>x
+    <footer>© 2026 Sarawan Restaurant | Premium Experience</footer>
+  </body>
+</html>
+x
